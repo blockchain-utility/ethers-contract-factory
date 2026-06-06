@@ -1,0 +1,6 @@
+{
+  "name": "ethers-contract-factory",
+  "version": "1.0.0",
+  "description": "ethers-contract-factory — npm package",
+  "main": "index.js"
+}
